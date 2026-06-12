@@ -1,0 +1,21 @@
+# Build artifacts
+target/
+*.class
+*.jar
+
+# Node
+node_modules/
+.vite/
+*.lock
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Playwright MCP
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
